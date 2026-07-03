@@ -1,0 +1,247 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="5ECW)qhap;8RL+3y}`eg">myMenu</variable><variable id="1vZ_X-kb2o=STvUsvS+l">babyDino</variable><variable id="5S-Y[VdBhpMJvYt.M%*T">mySprite</variable><variable id="8kI5k`K,ecaS|n:_]-sk">mySprite2</variable><variable type="KIND_SpriteKind" id="j~}%@#h1mbjMacGAv=y@">Player</variable><variable type="KIND_SpriteKind" id="ZCT.I@pC[(2BnPa;ny2,">Projectile</variable><variable type="KIND_SpriteKind" id="g+3$8WVpH:-p_$f$=Op_">Food</variable><variable type="KIND_SpriteKind" id="Wy9SD1Fx~1VOzR!Xj1h^">Enemy</variable><variable type="KIND_SpriteKind" id="D}{Ly,S73XO?[k9Tu!qn">MiniMenu</variable></variables><block type="pxt-on-start" id="NAl.3=Fg?T},@1b*jW.2" x="0" y="0"><statement name="HANDLER"><block type="variables_set" id="7T6amY^dL|gn4gi@^-x7"><field name="VAR" id="8kI5k`K,ecaS|n:_]-sk">mySprite2</field><value name="VALUE"><shadow type="math_number" id="_O)t-E/q|(fU9#`u0X`l"><field name="NUM">0</field></shadow><block type="spritescreate" id="?i)jR/4vSeO~@ob5cFEP"><value name="img"><shadow type="screen_image_picker" id="*z_0/:F9H:Ok4MOxNqmI"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+3 . . . . . . . . . . . . . . . 
+3 3 . . . . . . . . . . . . . . 
+. 3 3 3 . . . . . . . . . . . . 
+. . . 3 3 . 3 . . . . . . . . . 
+. . . . 3 3 3 . . . . . . . . . 
+. . . 3 . . 3 3 . . . . . . . . 
+. . . 3 . . 3 3 . . . . . . . . 
+. . . 3 . . . 3 3 3 . . . . . . 
+. . . 3 3 . . . . 3 . . . . . . 
+. . . . 3 3 . . 3 3 . . . . . . 
+. . . . . . 3 3 3 . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="Woj0/EMu~%K36]1!z/oI"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="variables_set" id="k?wcmKH!*+PeBbylmAtl"><field name="VAR" id="5S-Y[VdBhpMJvYt.M%*T">mySprite</field><value name="VALUE"><shadow type="math_number" id="u2W_fuGEnTbGbjBC7i:a"><field name="NUM">0</field></shadow><block type="spritescreate" id="tl?zZ]p+h%TS]V=`D2S+"><value name="img"><shadow type="screen_image_picker" id="UPdC^G`:D0N:BbKQ|e-9"><field name="img">img`
+........................
+..........bbbb..........
+........bbddddbb........
+.......bddbbbbddb.......
+......bdbbddddbbdb......
+.....bdbbdbbbbdbbdb.....
+.....bdbdbddddbdbdb.....
+.....cdbbdbbbbdbbdc.....
+.....cbdbbddddbbdbc.....
+.....efbddbbbbddbce.....
+.....eeffbddddbccee.....
+.....eeeeffcccceee......
+.....ceeeeeeeeeeee......
+.....ceeeeeeeeeeee......
+.....feeeeeeeeeeee......
+.....cceeeeeeeeeee......
+......feeeeeeeeeee......
+.....6fceeeeeeeeee6.....
+....6776eeeeeeeee676....
+...6777666eeee6666776...
+..67768e67766777667776..
+...668ee7768867788666...
+......ee77eeee77ecee....
+......ee6eeeeee6eef.....
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="ug(o,UtYMfwX|/FC%Mu~"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="game_control_sprite" id="l4`nha6.ndJ`sl6-_;ai"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="C]bo{MG*dOlpUT/%KK4+"><field name="VAR" id="5S-Y[VdBhpMJvYt.M%*T">mySprite</field></block></value><value name="vx"><shadow type="spriteSpeedPicker" id="__7m1f+9/!|7*Bdm#+wn"><field name="speed">100</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="g);5Ba.2w4+y0K.UcQzQ"><field name="speed">100</field></shadow></value><next><block type="camerafollow" id="7?9Op37nP3!rsy)dv^GW"><value name="sprite"><block type="variables_get" id="~KRp/$C~jRu(ZKoA{elS"><field name="VAR" id="5S-Y[VdBhpMJvYt.M%*T">mySprite</field></block></value><next><block type="device_pause" id="k=eNL*q$L555=HS[g*eH"><value name="pause"><shadow type="timePicker" id="?KpBTo3vCl~[+|:6r/H9"><field name="ms">1000</field></shadow></value><next><block type="variables_set" id="o_2GPFWIE7s8flSV6MG^"><field name="VAR" id="5ECW)qhap;8RL+3y}`eg">myMenu</field><value name="VALUE"><shadow type="math_number" id="30tAJMq)S2FAF5#QuEkx"><field name="NUM">0</field></shadow><block type="mini_menu_show_menu" id="rz]J4;aZe/OuS6p8u;@A"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="item1"><shadow type="mini_menu_create_menu_item" id="F`%fq*oj{c!EknCj4z:U"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id=":Pq^5?.=efGRKp@OX!cf"><field name="TEXT">abc</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="Dl3PFZ4Dun:;D885Mwzl"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="!0zfBC!X/l/7kBWMtJNV"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item2"><shadow type="mini_menu_create_menu_item" id="-oTVH$ZW,qB~TshSD)5T"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="dwg#78c=_AWh-qVh^*=D"><field name="TEXT">abc</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="v=D~O5(/VT:zSk{${GzV"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="=1wIO6m(tu(l^$1ea(pj"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item3"><shadow type="mini_menu_create_menu_item" id="9zf;/A!Na}z7D9w0/`?e"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="UGXrMt4sA0M;nAE`vuMG"><field name="TEXT">abc</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="v3h75~d7@@bK=d!7%VOg"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="/*eAi{./$bXf2xGEfhN@"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item4"><shadow type="mini_menu_create_menu_item" id="uk3d5p`mxqWP6c!(g)Yz"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="JrCc|azy$s?1p[w]DkhR"><field name="TEXT">abc</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="J?9eR]3=F{FJlB3G{brJ"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="V;i~SLun`H;|,05?}/#v"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item5"><shadow type="mini_menu_create_menu_item" id="|Q,%B9F/7A2#16)t${i!"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="{s%fWjH`ZMcp.IZ~g}A:"><field name="TEXT">abc</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="vblDs)e`6e*,FK2++Q|b"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id=":,,D2:[PZPRy^?vM.Upn"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item6"><shadow type="mini_menu_create_menu_item" id=")/dGlb%NflCNO^Kl|]Qj"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="ktD+UM|;}j$xba@$N+Ch"><field name="TEXT">abc</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="QQuUwl$Nt-)K]d3{:d[z"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="8{m4?Khd/9kY:(@Uq%[F"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item7"><shadow type="mini_menu_create_menu_item" id="nU9P$mwZZMbyi0-P.J-8"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="c*QA:V`.5OW|v}3GGmA~"><field name="TEXT">abc</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="2^i*!{Zk@~mgDZ0KYoid"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="on4$^W/Z_GFluB?}(Y~X"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item8"><shadow type="mini_menu_create_menu_item" id="TiGHhTvGJjzupJW?Nq[M"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="b%YHEQ;%kDuvL:W(o,rr"><field name="TEXT">abc</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="0)eipG2J3:Sq1_Mj9J`9"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="=(zW?RU+oFXsvS=WF]gX"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item9"><shadow type="mini_menu_create_menu_item" id="Y5@BGv|/fRmCkw/y=dTg"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="`SsRK_hYMOIZwA`vx$W,"><field name="TEXT">abc</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="-y|XYXd=y97ofa:E45wB"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id=";xG=^kAC{^%WxtCR|vKA"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item10"><shadow type="mini_menu_create_menu_item" id="Afh,e1QO4~#qg@Q=cWj6"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="^_bzhsgrN|?pNQ1KL(he"><field name="TEXT">abc</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="DX~^_i9%I7luhXMpk}_("><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id=")]Wq4kOe!W`(i)f#!OkU"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item11"><shadow type="mini_menu_create_menu_item" id="rKw4,KHf?ZxDo,so6N_X"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="NxVKfh/e7ZDwl`N7W0XT"><field name="TEXT">abc</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="Oq@2UlzZqJ14YI)9dk8V"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="Cl1EP2iE:FFmnV7#sF,E"><field name="BOOL">FALSE</field></shadow></value></shadow></value><value name="item12"><shadow type="mini_menu_create_menu_item" id="X[^t9_Hge8i[CXJeGXlU"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="text"><shadow type="text" id="ep[i.;]kz,oc%Q+AJ:/V"><field name="TEXT">abc</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="BtJIXx*4E,xLTv27Et-6"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="T)pnad~VynxJj;vxaBew"><field name="BOOL">FALSE</field></shadow></value></shadow></value></block></value></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
